@@ -39,6 +39,10 @@ Java · Python · MySQL · JavaScript
   <img width="48%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilprasad433&layout=compact&theme=tokyonight">
 </p>
 
+## 🐍 Contribution snake
+
+<p align="center"><img alt="Contribution snake" src="https://raw.githubusercontent.com/nikhilprasad433/nikhilprasad433/output/github-contribution-grid-snake.svg"></p>p>
+
 ---
 
 Code · Learn · Build · Repeat
