@@ -41,7 +41,7 @@ Java · Python · MySQL · JavaScript
 
 ## 🐍 Contribution snake
 
-<p align="center"><img alt="Contribution snake" src="https://raw.githubusercontent.com/nikhilprasad433/nikhilprasad433/output/github-contribution-grid-snake.svg"></p>p>
+<p align="center"><img alt="Contribution snake" src="https://raw.githubusercontent.com/nikhilprasad433/nikhilprasad433/output/github-contribution-grid-snake.svg"></p>
 
 ---
 
